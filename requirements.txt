@@ -14,3 +14,4 @@ aiomysql
 asyncmy
 greenlet
 redis
+httpx
