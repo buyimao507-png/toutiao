@@ -9,3 +9,7 @@ passlib[bcrypt]
 python-multipart
 python-dotenv
 requests
+sqlalchemy[asyncio]
+aiomysql
+asyncmy
+greenlet
