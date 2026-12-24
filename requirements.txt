@@ -13,3 +13,4 @@ sqlalchemy[asyncio]
 aiomysql
 asyncmy
 greenlet
+redis
