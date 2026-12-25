@@ -1,9 +1,15 @@
 .env
+.env.*
+!.env.example
 *.sql
 __pycache__/
 *.pyc
 .venv/
 node_modules/
 dist/
+.idea/
+.pytest_cache/
 code.py
 mysql_schema_create_adddata.py
+requirements_current.txt
+.nested_git_backup/
