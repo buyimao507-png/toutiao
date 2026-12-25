@@ -27,3 +27,4 @@ AI_API_ENDPOINT = os.getenv(
 )
 AI_API_KEY = os.getenv("AI_API_KEY", "")
 AI_MODEL = os.getenv("AI_MODEL", "qwen3-max-preview")
+ALLOW_DB_OFFLINE = false
