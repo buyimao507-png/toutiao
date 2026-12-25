@@ -2,9 +2,10 @@ import ssl
 from sqlalchemy import text
 from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession, async_sessionmaker
 
-from config.settings import ASYNC_DATABASE_URL, DEBUG_MODE, _connect_args, ALLOW_DB_OFFLINE
+from config.settings import ASYNC_DATABASE_URL, DEBUG_MODE, ALLOW_DB_OFFLINE
 
 DB_AVAILABLE = False
+_connect_args = {}
 
 # 确保 TiDB Cloud 公网连接启用 TLS（若 _connect_args 已配置 ssl 可按需合并）
 effective_connect_args = dict(_connect_args or {})
