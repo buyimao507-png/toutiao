@@ -1,11 +1,26 @@
 services:
   - type: web
     name: toutiao-backend
-    runtime: python
-    buildCommand: pip install -r requirements.txt
-    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /health
     envVars:
+      - key: TIDB_HOST
+        sync: false
+      - key: TIDB_PORT
+        value: "4000"
+      - key: TIDB_USER
+        sync: false
+      - key: TIDB_PASSWORD
+        sync: false
+      - key: TIDB_DB_NAME
+        value: "news_app"
+      - key: DB_SSL_MODE
+        value: "ca"
       - key: ALLOW_DB_OFFLINE
         value: "false"
       - key: DEBUG_MODE
         value: "false"
+      - key: ALLOWED_ORIGINS
+        sync: false
